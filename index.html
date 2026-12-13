@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Robinson–Seaton Journey — A Family Story Across Two Continents</title>
+
+  <!-- Editorial Typography: Newsreader & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            heritage: {
+              bg: '#faf8f5',
+              surface: '#ffffff',
+              ink: '#1c1a17',
+              inkSoft: '#4a453e',
+              muted: '#756e64',
+              rule: '#e6dfd5',
+              accent: '#8b3a2b',
+              accentSoft: '#f5ebe8',
+              gold: '#a67c37',
+              goldSoft: '#f7f1e3',
+            }
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --ink: #1c1a17;
+      --ink-soft: #4a453e;
+      --muted: #756e64;
+      --rule: #e6dfd5;
+      --accent: #8b3a2b;
+      --accent-soft: #f5ebe8;
+      --gold: #a67c37;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-editorial {
+      font-family: 'Newsreader', Georgia, serif;
+    }
+
+    /* Subtle archival paper texture overlay */
+    .paper-grain {
+      background-image: radial-gradient(rgba(166, 124, 55, 0.06) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+
+    /* Custom scrollbar for horizontal elements */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Editorial drop-cap */
+    .drop-cap::first-letter {
+      float: left;
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 3.4rem;
+      line-height: 0.85;
+      padding-top: 4px;
+      padding-right: 12px;
+      padding-bottom: 2px;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* Tree connector lines */
+    .tree-node-active {
+      border-color: var(--accent) !important;
+      background-color: var(--accent-soft) !important;
+      box-shadow: 0 10px 25px -5px rgba(139, 58, 43, 0.14);
+    }
+  </style>
+</head>
+<body class="bg-heritage-bg text-heritage-ink selection:bg-heritage-accentSoft selection:text-heritage-accent">
+
+  <!-- Sticky Editorial Topbar -->
+  <header class="sticky top-0 z-40 bg-heritage-bg/95 backdrop-blur-md border-b border-heritage-rule">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <span class="w-2.5 h-2.5 rounded-full bg-heritage-accent group-hover:scale-125 transition-transform"></span>
+        <span class="font-editorial text-lg sm:text-xl font-medium tracking-tight text-heritage-ink">
+          The Robinson–Seaton Journey
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary sections" class="hidden md:flex items-center gap-7 text-sm font-medium text-heritage-inkSoft">
+        <a href="#decades" class="hover:text-heritage-accent transition-colors py-1">Decades</a>
+        <a href="#threads" class="hover:text-heritage-accent transition-colors py-1">Three Threads</a>
+        <a href="#tree" class="hover:text-heritage-accent transition-colors py-1">Family Tree</a>
+        <a href="#voices" class="hover:text-heritage-accent transition-colors py-1">Twelve Voices</a>
+      </nav>
+
+      <!-- Mobile Quick Menu Button -->
+      <button id="mobileMenuBtn" type="button" aria-label="Toggle navigation" class="md:hidden p-2 rounded-lg border border-heritage-rule text-heritage-ink hover:bg-heritage-accentSoft transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-heritage-rule bg-heritage-surface px-4 py-3 space-y-2">
+      <a href="#decades" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-heritage-inkSoft hover:bg-heritage-accentSoft hover:text-heritage-accent">Decades (1920s–2020s)</a>
+      <a href="#threads" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-heritage-inkSoft hover:bg-heritage-accentSoft hover:text-heritage-accent">Three Threads</a>
+      <a href="#tree" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-heritage-inkSoft hover:bg-heritage-accentSoft hover:text-heritage-accent">Family Tree</a>
+      <a href="#voices" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-heritage-inkSoft hover:bg-heritage-accentSoft hover:text-heritage-accent">Twelve Voices</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Editorial Hero Section -->
+    <section class="relative overflow-hidden border-b border-heritage-rule paper-grain">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-16 sm:pt-20 sm:pb-24">
+        <div class="max-w-3xl">
+          <p class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.16em] text-heritage-accent mb-5">
+            <span class="w-6 h-[1px] bg-heritage-accent"></span>
+            A Family Story Across Two Continents · 1920s – 2020s
+          </p>
+
+          <h1 class="font-editorial text-4xl sm:text-5xl lg:text-[3.5rem] font-medium leading-[1.1] tracking-tight text-heritage-ink mb-7">
+            From the Red Hills of Clarendon to the Streets of Birmingham <span class="italic font-normal text-heritage-accent">— and Beyond</span>
+          </h1>
+
+          <p class="text-base sm:text-lg lg:text-xl leading-relaxed text-heritage-inkSoft font-normal mb-9">
+            Across a century of sea crossings, brick terraces, Sunday hymns, and kitchen-table wisdom, the Robinson and Seaton families carried the warmth of rural Jamaica into the industrial heart of England, northern Germany, and Detroit. This living archive gathers eleven decades of memory, kinship, and twelve distinct voices bound by shared roots.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+            <a href="#decades" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-heritage-accent text-white text-sm font-semibold shadow-sm hover:bg-[#732e21] transition-colors">
+              Explore the Eleven Decades
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+            <a href="#tree" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-heritage-surface border border-heritage-rule text-heritage-ink text-sm font-semibold hover:border-heritage-gold hover:bg-heritage-goldSoft/40 transition-colors">
+              Walk the Family Tree
+            </a>
+          </div>
+        </div>
+
+        <!-- Subtle Warm Heritage Banner / Geography Strip -->
+        <div class="mt-12 sm:mt-16 pt-8 border-t border-heritage-rule grid grid-cols-2 sm:grid-cols-4 gap-6">
+          <div>
+            <span class="block text-[11px] font-semibold uppercase tracking-widest text-heritage-gold mb-1">Origin · 1920s</span>
+            <p class="font-editorial text-lg font-medium text-heritage-ink">Clarendon &amp; St. Catherine</p>
+            <p class="text-xs text-heritage-muted mt-0.5">Red earth, hillside farms &amp; parish chapels</p>
+          </div>
+          <div>
+            <span class="block text-[11px] font-semibold uppercase tracking-widest text-heritage-gold mb-1">Crossing · 1950s–60s</span>
+            <p class="font-editorial text-lg font-medium text-heritage-ink">Birmingham, Midlands</p>
+            <p class="text-xs text-heritage-muted mt-0.5">Windrush ships, foundries &amp; NHS wards</p>
+          </div>
+          <div>
+            <span class="block text-[11px] font-semibold uppercase tracking-widest text-heritage-gold mb-1">Horizons · 1980s–90s</span>
+            <p class="font-editorial text-lg font-medium text-heritage-ink">Northern Germany</p>
+            <p class="text-xs text-heritage-muted mt-0.5">Service abroad &amp; transatlantic family ties</p>
+          </div>
+          <div>
+            <span class="block text-[11px] font-semibold uppercase tracking-widest text-heritage-gold mb-1">Present · 2000s–2020s</span>
+            <p class="font-editorial text-lg font-medium text-heritage-ink">UK, Germany &amp; Detroit</p>
+            <p class="text-xs text-heritage-muted mt-0.5">Four generations carrying the torch</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: DECADES (1920s – 2020s) -->
+    <section id="decades" class="py-16 sm:py-24 border-b border-heritage-rule">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.16em] text-heritage-accent">Chronicle · 1920s to 2020s</span>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-heritage-ink mt-2">
+              Eleven Decades of Movement &amp; Memory
+            </h2>
+          </div>
+          <p class="text-sm sm:text-base text-heritage-inkSoft max-w-md">
+            Select any decade card below to open the archival dispatch—complete with historical context, family milestones, and primary-source reflections.
+          </p>
+        </div>
+
+        <!-- Decades Grid (11 Decades) -->
+        <div id="decadesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Populated dynamically by JavaScript for clean maintainability and modal binding -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: THREE THREADS -->
+    <section id="threads" class="py-16 sm:py-24 bg-heritage-surface border-b border-heritage-rule">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-14">
+          <span class="text-xs font-semibold uppercase tracking-[0.16em] text-heritage-gold">Enduring Values</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-heritage-ink mt-2">
+            Three Threads Woven Through Every Generation
+          </h2>
+          <p class="text-heritage-inkSoft mt-3 text-base leading-relaxed">
+            Whether spoken in Jamaican patois on a verandah in Clarendon, a Brummie lilt in Handsworth, German in Lower Saxony, or American cadence in Detroit, three quiet commitments anchor the family.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Thread 1 -->
+          <article class="p-7 sm:p-8 rounded-2xl bg-heritage-bg border border-heritage-rule flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-heritage-accentSoft text-heritage-accent flex items-center justify-center mb-6">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m-6-9h12" />
+                </svg>
+              </div>
+              <span class="text-xs font-semibold uppercase tracking-widest text-heritage-muted">Thread I</span>
+              <h3 class="font-editorial text-2xl font-medium text-heritage-ink mt-1 mb-3">Faith &amp; Steadfastness</h3>
+              <p class="text-sm sm:text-base text-heritage-inkSoft leading-relaxed">
+                From early-morning scripture readings in Clarendon to white-gloved Sunday services in Birmingham, prayer was never abstract—it was practical courage. When letters from home arrived late or winter fog pressed against unfamiliar windows, hymnbooks and shared grace kept spirits upright.
+              </p>
+            </div>
+            <blockquote class="mt-6 pt-5 border-t border-heritage-rule font-editorial italic text-sm text-heritage-accent">
+              “Whatever ocean lies between us, the same morning mercy wakes every house.”
+            </blockquote>
+          </article>
+
+          <!-- Thread 2 -->
+          <article class="p-7 sm:p-8 rounded-2xl bg-heritage-bg border border-heritage-rule flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-heritage-goldSoft text-heritage-gold flex items-center justify-center mb-6">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <span class="text-xs font-semibold uppercase tracking-widest text-heritage-muted">Thread II</span>
+              <h3 class="font-editorial text-2xl font-medium text-heritage-ink mt-1 mb-3">Migration &amp; Reinvention</h3>
+              <p class="text-sm sm:text-base text-heritage-inkSoft leading-relaxed">
+                Leaving sunlit hillsides for damp brick streets required fierce adaptability. The Windrush pioneers packed Sunday suits in cardboard grips, learned new trades on factory floors and hospital wards, and built warm sanctuaries—turning rented rooms into enduring family homes.
+              </p>
+            </div>
+            <blockquote class="mt-6 pt-5 border-t border-heritage-rule font-editorial italic text-sm text-heritage-gold">
+              “We did not come merely to survive the cold; we came to plant a garden inside it.”
+            </blockquote>
+          </article>
+
+          <!-- Thread 3 -->
+          <article class="p-7 sm:p-8 rounded-2xl bg-heritage-bg border border-heritage-rule flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-heritage-accentSoft text-heritage-accent flex items-center justify-center mb-6">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <span class="text-xs font-semibold uppercase tracking-widest text-heritage-muted">Thread III</span>
+              <h3 class="font-editorial text-2xl font-medium text-heritage-ink mt-1 mb-3">Service &amp; Kinship</h3>
+              <p class="text-sm sm:text-base text-heritage-inkSoft leading-relaxed">
+                In every city, the Robinson–Seaton front door stood unlocked for cousins, neighbors, and newcomers needing a hot meal, a partner-hand savings pool, or guidance through school and work. Nursing, public service, mentorship, and hospitality remain the family’s shared calling.
+              </p>
+            </div>
+            <blockquote class="mt-6 pt-5 border-t border-heritage-rule font-editorial italic text-sm text-heritage-accent">
+              “A pot on the stove is never measured only for the people already seated.”
+            </blockquote>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: INTERACTIVE FAMILY TREE -->
+    <section id="tree" class="py-16 sm:py-24 border-b border-heritage-rule paper-grain">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <span class="text-xs font-semibold uppercase tracking-[0.16em] text-heritage-accent">Lineage &amp; Kinship</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-heritage-ink mt-2">
+            Four Generations of the Robinson–Seaton Tree
+          </h2>
+          <p class="text-heritage-inkSoft mt-3 text-base">
+            Click or tap any family member across the four generational tiers to inspect their birthplace, life milestones, and connections across Jamaica, the UK, Germany, and the United States.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Interactive Tree Diagram (7 columns on desktop) -->
+          <div class="lg:col-span-7 space-y-6 bg-heritage-surface p-5 sm:p-7 rounded-2xl border border-heritage-rule shadow-sm">
+            
+            <!-- Generation 1: Roots -->
+            <div>
+              <div class="flex items-center justify-between mb-2.5">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-heritage-gold">Generation I · Clarendon Foundations</span>
+                <span class="text-[11px] text-heritage-muted">1900s – 1940s</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button type="button" data-member="elders-robinson" class="tree-node text-left p-3.5 rounded-xl border border-heritage-rule bg-heritage-bg hover:border-heritage-accent transition-all">
+                  <div class="font-editorial font-medium text-base text-heritage-ink">Samuel &amp; Beatrice Robinson</div>
+                  <div class="text-xs text-heritage-muted mt-0.5">Clarendon Hills, Jamaica · Cultivators &amp; Elders</div>
+                </button>
+                <button type="button" data-member="elders-seaton" class="tree-node text-left p-3.5 rounded-xl border border-heritage-rule bg-heritage-bg hover:border-heritage-accent transition-all">
+                  <div class="font-editorial font-medium text-base text-heritage-ink">Arthur &amp; Miriam Seaton</div>
+                  <div class="text-xs text-heritage-muted mt-0.5">St. Catherine &amp; Clarendon · Parish Artisans</div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Connector Arrow -->
+            <div class="flex justify-center">
+              <div class="h-5 w-[1.5px] bg-heritage-gold/60"></div>
+            </div>
+
+            <!-- Generation 2: Matriarchal Pillar -->
+            <div>
+              <div class="flex items-center justify-between mb-2.5">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-heritage-accent">Generation II · The Bridge Across the Atlantic</span>
+                <span class="text-[11px] text-heritage-muted">1930s – 2010s</span>
+              </div>
+              <button type="button" data-member="mercybelle" class="tree-node tree-node-active w-full text-left p-4 rounded-xl border-2 border-heritage-accent bg-heritage-accentSoft transition-all">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="font-editorial font-semibold text-lg text-heritage-ink">Mercybelle “Jean / Nanny” Seaton</div>
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-heritage-accent text-white">Matriarch &amp; Anchor</span>
+                </div>
+                <div class="text-xs text-heritage-inkSoft mt-1">Clarendon, Jamaica → Birmingham, England · NHS Caregiver &amp; Family Cornerstone</div>
+              </button>
+            </div>
+
+            <!-- Connector Arrow -->
+            <div class="flex justify-center">
+              <div class="h-5 w-[1.5px] bg-heritage-gold/60"></div>
+            </div>
+
+            <!-- Generation 3: The Builders -->
+            <div>
+              <div class="flex items-center justify-between mb-2.5">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-heritage-gold">Generation III · Builders Across Three Nations</span>
+                <span class="text-[11px] text-heritage-muted">1950s – Present</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <button type="button" data-member="glen" class="tree-node text-left p-3.5 rounded-xl border border-heritage-rule bg-heritage-bg hover:border-heritage-accent transition-all">
+                  <div class="font-editorial font-medium text-base text-heritage-ink">Glen Robinson</div>
+                  <div class="text-xs text-heritage-muted mt-0.5">Jamaica &amp; Birmingham · Craftsman &amp; Storyteller</div>
+                </button>
+                <button type="button" data-member="bing" class="tree-node text-left p-3.5 rounded-xl border border-heritage-rule bg-heritage-bg hover:border-heritage-accent transition-all">
+                  <div class="font-editorial font-medium text-base text-heritage-ink">Edward “Bing” Thomas</div>
+                  <div class="text-xs text-heritage-muted mt-0.5">Birmingham, UK · Community Mentor &amp; Elder</div>
+                </button>
+                <button type="button" data-member="sandy-katja" class="tree-node text-left p-3.5 rounded-xl border border-heritage-rule bg-heritage-bg hover:border-heritage-accent transition-all">
+                  <div class="font-editorial font-medium text-base text-heritage-ink">Fitz-Albert “Sandy” &amp; Katja Seaton</div>
+                  <div class="text-xs text-heritage-muted mt-0.5">UK &amp; Northern Germany · Global Bridge</div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Connector Arrow -->
+            <div class="flex justify-center">
+              <div class="h-5 w-[1.5px] bg-heritage-gold/60"></div>
+            </div>
+
+            <!-- Generation 4: Torchbearers & Next Generation -->
+            <div>
+              <div class="flex items-center justify-between mb-2.5">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-heritage-gold">Generation IV · Torchbearers &amp; New Horizons</span>
+                <span class="text-[11px] text-heritage-muted">1980s – 2020s</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button type="button" data-member="xtina" class="tree-node text-left p-3.5 rounded-xl border border-heritage-rule bg-heritage-bg hover:border-heritage-accent transition-all">
+                  <div class="font-editorial font-medium text-base text-heritage-ink">Christina “Xtina”</div>
+                  <div class="text-xs text-heritage-muted mt-0.5">Northern Germany &amp; UK · Creative &amp; Archivist</div>
+                </button>
+                <button type="button" data-member="natalie-sean" class="tree-node text-left p-3.5 rounded-xl border border-heritage-rule bg-heritage-bg hover:border-heritage-accent transition-all">
+                  <div class="font-editorial font-medium text-base text-heritage-ink">Natalie Robinson &amp; Sean Cross</div>
+                  <div class="text-xs text-heritage-muted mt-0.5">Birmingham → Detroit, MI · Transatlantic Kin</div>
+                </button>
+                <button type="button" data-member="julia" class="tree-node text-left p-3.5 rounded-xl border border-heritage-rule bg-heritage-bg hover:border-heritage-accent transition-all">
+                  <div class="font-editorial font-medium text-base text-heritage-ink">Julia Pennant</div>
+                  <div class="text-xs text-heritage-muted mt-0.5">West Midlands, UK · Educator &amp; Advocate</div>
+                </button>
+                <button type="button" data-member="next-gen" class="tree-node text-left p-3.5 rounded-xl border border-heritage-rule bg-heritage-bg hover:border-heritage-accent transition-all">
+                  <div class="font-editorial font-medium text-base text-heritage-ink">The Fifth-Generation Children</div>
+                  <div class="text-xs text-heritage-muted mt-0.5">Birmingham, Germany &amp; Detroit · 2010s–2020s</div>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Selected Family Member Detail Card (5 columns on desktop) -->
+          <aside id="treeDetailPanel" aria-live="polite" class="lg:col-span-5 bg-heritage-surface p-6 sm:p-8 rounded-2xl border border-heritage-rule shadow-sm lg:sticky lg:top-24">
+            <!-- Populated dynamically on load & click -->
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: TWELVE VOICES -->
+    <section id="voices" class="py-16 sm:py-24 bg-heritage-surface border-b border-heritage-rule">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.16em] text-heritage-accent">Oral Histories &amp; Portraits</span>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-heritage-ink mt-2">
+              Twelve Voices of the Family
+            </h2>
+            <p class="text-heritage-inkSoft mt-2 max-w-2xl text-base">
+              Twelve individual portraits capturing lived memories across Clarendon, Birmingham, northern Germany, and Detroit. Click any portrait frame to inspect the archival plate and full story.
+            </p>
+          </div>
+
+          <!-- Filter Pills -->
+          <div id="voiceFilters" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter family voices">
+            <button type="button" data-filter="all" class="voice-filter-btn active px-3.5 py-2 rounded-full text-xs font-semibold bg-heritage-accent text-white transition-colors">
+              All Twelve (12)
+            </button>
+            <button type="button" data-filter="jamaica" class="voice-filter-btn px-3.5 py-2 rounded-full text-xs font-semibold bg-heritage-bg text-heritage-inkSoft border border-heritage-rule hover:border-heritage-accent transition-colors">
+              Jamaica Roots
+            </button>
+            <button type="button" data-filter="uk" class="voice-filter-btn px-3.5 py-2 rounded-full text-xs font-semibold bg-heritage-bg text-heritage-inkSoft border border-heritage-rule hover:border-heritage-accent transition-colors">
+              Birmingham &amp; UK
+            </button>
+            <button type="button" data-filter="global" class="voice-filter-btn px-3.5 py-2 rounded-full text-xs font-semibold bg-heritage-bg text-heritage-inkSoft border border-heritage-rule hover:border-heritage-accent transition-colors">
+              Germany &amp; Detroit
+            </button>
+            <button type="button" data-filter="nextgen" class="voice-filter-btn px-3.5 py-2 rounded-full text-xs font-semibold bg-heritage-bg text-heritage-inkSoft border border-heritage-rule hover:border-heritage-accent transition-colors">
+              Next Generation
+            </button>
+          </div>
+        </div>
+
+        <!-- Twelve Voices Grid -->
+        <div id="voicesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING REFLECTION -->
+    <section class="py-16 sm:py-24 paper-grain">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="inline-block w-10 h-[1.5px] bg-heritage-gold mb-6"></span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-heritage-ink mb-6">
+          A Living Record Still Being Written
+        </h2>
+        <p class="font-editorial text-lg sm:text-xl leading-relaxed text-heritage-inkSoft italic mb-6">
+          “Every family carries an invisible atlas inside its names. When a child in Detroit or Lower Saxony asks why Sunday dinner smells of thyme, allspice, and slow-simmered grace, the answer reaches back across the Atlantic to a red-earth lane in Clarendon—and forward into every room they will ever bless.”
+        </p>
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-heritage-muted">
+          The Robinson–Seaton Family Archive · Preserved for the Generations to Come
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="bg-heritage-ink text-heritage-bg/85 py-12 border-t border-heritage-rule">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div>
+        <div class="font-editorial text-xl text-white font-medium">The Robinson–Seaton Journey</div>
+        <p class="text-xs text-heritage-bg/65 mt-1">
+          Clarendon, Jamaica · Birmingham, United Kingdom · Northern Germany · Detroit, Michigan
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-5 text-xs font-medium text-heritage-bg/75">
+        <a href="#decades" class="hover:text-white transition-colors">Decades</a>
+        <a href="#threads" class="hover:text-white transition-colors">Three Threads</a>
+        <a href="#tree" class="hover:text-white transition-colors">Family Tree</a>
+        <a href="#voices" class="hover:text-white transition-colors">Twelve Voices</a>
+        <a href="#top" class="hover:text-white transition-colors">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DECADE DISPATCH MODAL -->
+  <div id="decadeModal" role="dialog" aria-modal="true" aria-labelledby="decadeModalTitle" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-heritage-ink/65 backdrop-blur-xs">
+    <div class="bg-heritage-surface border border-heritage-rule rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl p-6 sm:p-9 relative">
+      <button id="closeDecadeModal" type="button" aria-label="Close decade story" class="absolute top-5 right-5 w-9 h-9 rounded-full border border-heritage-rule flex items-center justify-center text-heritage-inkSoft hover:bg-heritage-accentSoft hover:text-heritage-accent transition-colors">
+        ✕
+      </button>
+      <div id="decadeModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ARCHIVAL LIGHTBOX MODAL (For Twelve Voices & Archival Plates) -->
+  <div id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-heritage-ink/80 backdrop-blur-sm">
+    <div class="bg-heritage-surface border border-heritage-rule rounded-2xl max-w-3xl w-full max-h-[92vh] overflow-y-auto shadow-2xl overflow-hidden relative">
+      <button id="closeLightbox" type="button" aria-label="Close archival lightbox" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-heritage-surface/90 border border-heritage-rule flex items-center justify-center text-heritage-ink hover:bg-heritage-accentSoft hover:text-heritage-accent transition-colors">
+        ✕
+      </button>
+      <div id="lightboxBody"></div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. DATA: ELEVEN DECADES (1920s – 2020s)
+    // =========================================================================
+    const DECADES_DATA = [
+      {
+        decade: "1920s",
+        title: "Red Earth & Hillside Chapels",
+        location: "Clarendon & St. Catherine, Jamaica",
+        summary: "Smallholder farming, cooperative 'morning sport' land clearing, and the parish church rhythms that shaped the Robinson and Seaton elders.",
+        narrative: "In the cool interior hills of Clarendon and neighboring St. Catherine, life moved to the cadence of yam harvests, citrus groves, and the bell of the district chapel. Samuel and Beatrice Robinson alongside Arthur and Miriam Seaton raised children in stone-and-timber homes where literacy, Sunday dress, and mutual aid among neighbors were non-negotiable pillars of dignity.",
+        artifactNote: "Archival Ledger Note: Baptismal and land-tax entries from Clarendon Parish, 1924–1929.",
+        quote: "Before the sun cleared the ridge, the hoe was in the soil and the kettle was on the stone."
+      },
+      {
+        decade: "1930s",
+        title: "Resilience Through Lean Seasons",
+        location: "Rural Clarendon, Jamaica",
+        summary: "Weathering global economic depression and fierce Caribbean storms through extended-family solidarity and craft skills.",
+        narrative: "As global sugar and banana prices faltered during the 1930s, self-reliance became an art form. Carpentry, dressmaking, market-day trading in May Pen, and carefully tended provision grounds ensured no child in the yard went hungry. It was in this decade that young Mercybelle Seaton absorbed the quiet composure and generosity that would later sustain an entire transatlantic family.",
+        artifactNote: "Oral Tradition: Market-day baskets woven from thatch palm and carried at dawn.",
+        quote: "We had little coin in the pocket, yet our table always had room for a passing cousin."
+      },
+      {
+        decade: "1940s",
+        title: "Wartime Rumors & Wider Horizons",
+        location: "Kingston & Clarendon, Jamaica",
+        summary: "World War II service, wireless radio broadcasts, and the first whispers of rebuilding Britain.",
+        narrative: "Young men from Jamaican parishes volunteered for the RAF and Merchant Navy, returning with stories of London fog, English factories, and vast ocean liners. Around battery-powered wireless sets in Clarendon, the younger generation began imagining lives stretching beyond the blue horizon of Kingston Harbour.",
+        artifactNote: "Historical Context: 1948 sailing of the Empire Windrush sparks a generation's boldest decision.",
+        quote: "The sea stopped looking like a wall and started looking like a road."
+      },
+      {
+        decade: "1950s",
+        title: "Cardboard Grips & Atlantic Crossings",
+        location: "Kingston → Southampton & Birmingham, UK",
+        summary: "Boarding passenger liners in Sunday best to answer Britain’s post-war call for nurses, transport workers, and foundry hands.",
+        narrative: "With tightly corded suitcases, blue airmail aerogrammes, and addresses scribbled on slips of paper, members of the Robinson and Seaton families stepped onto the docks at Southampton and boarded steam trains north to Birmingham. They arrived to soot-darkened Victorian terraces, biting Midland winds, and signs in lodging-house windows—yet immediately organized 'partner' savings hands and warm parlor gatherings.",
+        artifactNote: "Archival Keepsake: Blue British Overseas Airways aerogramme postmarked Birmingham, 1957.",
+        quote: "We stepped off the train in our sharpest coats, determined that the cold would never freeze our manners."
+      },
+      {
+        decade: "1960s",
+        title: "Putting Down Roots in the Midlands",
+        location: "Handsworth, Aston & Smethwick, Birmingham",
+        summary: "Buying the first family homes, working double shifts on NHS wards and factory lines, and raising British-born children.",
+        narrative: "Throughout the 1960s, Mercybelle 'Jean' Seaton and her contemporaries turned rented rooms into owned terraced houses with immaculate front parlors, lace curtains, and radiograms playing ska, soul, and sacred hymns. While Britain debated immigration in Parliament, the family focused on school uniforms, hospital night shifts, and Saturday trips to the Bull Ring open market for dasheen, plantain, and saltfish.",
+        artifactNote: "Family Milestone: First permanent Robinson–Seaton freehold home acquired in Birmingham.",
+        quote: "Every brick of that terraced house was paid for with overtime, thrift, and Sunday prayer."
+      },
+      {
+        decade: "1970s",
+        title: "Two Cultures Under One Roof",
+        location: "Birmingham, West Midlands",
+        summary: "Navigating youth identity in 1970s Britain while keeping Jamaican storytelling, music, and discipline alive at home.",
+        narrative: "As Glen Robinson, Edward 'Bing' Thomas, and Fitz-Albert 'Sandy' Seaton came of age in the West Midlands, the household hummed with creative tension and pride. Playground accents blended Brummie vowels with Clarendon proverbs; steel-band and reggae rhythms echoed down residential streets; and education was championed as the key to every locked door.",
+        artifactNote: "Cultural Snapshot: Vinyl records stacked beside hardcover encyclopedias in the front room.",
+        quote: "Outside the gate you learned to stand your ground; inside the gate you remembered whose child you were."
+      },
+      {
+        decade: "1980s",
+        title: "New Bridges to Continental Europe",
+        location: "Birmingham, UK & Northern Germany",
+        summary: "Service and career paths carry the family into Northern Germany, forging enduring Anglo-German-Caribbean kinship.",
+        narrative: "In the 1980s, the family map expanded beyond the English Channel. Fitz-Albert 'Sandy' Seaton built a life in Northern Germany alongside Katja Seaton, blending Caribbean warmth and British humor with North German clarity and coastal calm. Summer holidays soon meant ferry crossings and multilingual laughter at the dinner table.",
+        artifactNote: "Archival Stamp: West German residence stamps and bilingual family photo albums.",
+        quote: "From Clarendon to Birmingham to Lower Saxony—love learned to speak three languages effortlessly."
+      },
+      {
+        decade: "1990s",
+        title: "The Matriarch’s Porch & Transatlantic Ties",
+        location: "Birmingham, Germany & Return Visits to Jamaica",
+        summary: "Mercybelle becomes 'Nanny' to a booming third and fourth generation, anchoring reunions across three countries.",
+        narrative: "By the 1990s, Mercybelle 'Jean / Nanny' Seaton stood at the center of an international constellation. Whether hosting grandchildren in Birmingham, traveling to visit Christina 'Xtina' in Germany, or returning to Clarendon to walk the red-earth lanes of her youth, she remained the living memory bank of both clans.",
+        artifactNote: "Audio Memory: Cassette tapes recorded in Birmingham capturing Nanny’s stories of 1930s Jamaica.",
+        quote: "Come sit down, eat first—then tell me everything."
+      },
+      {
+        decade: "2000s",
+        title: "Crossing the Atlantic Once More",
+        location: "Birmingham, UK → Detroit, Michigan, USA",
+        summary: "Natalie Robinson and Sean Cross extend the family story to North America’s Motor City.",
+        narrative: "Echoing the courage of their elders fifty years earlier, Natalie Robinson and Sean Cross carried the Robinson–Seaton heritage across the Atlantic to Detroit, Michigan. In a city shaped by its own proud history of migration, music, and industrial grit, they established a new North American hearth while staying tightly woven into British and German family life.",
+        artifactNote: "Transatlantic Link: Weekly Sunday calls connecting Detroit, Birmingham, and Northern Germany.",
+        quote: "Different shoreline, same heartbeat."
+      },
+      {
+        decade: "2010s",
+        title: "Gathering the Threads & Honoring Elders",
+        location: "UK, Germany, USA & Jamaica",
+        summary: "Milestone birthdays, genealogical research, and documenting oral histories before memory fades.",
+        narrative: "Across the 2010s, cousins and elders—including Glen, Bing, Sandy, Katja, Julia Pennant, Xtina, Natalie, and Sean—began systematically gathering photographs, ship manifests, and recorded reminiscences. Milestone family gatherings became living classrooms where younger nieces and nephews traced their lineage back to Clarendon.",
+        artifactNote: "Archive Initiative: First digitized collection of family portraits and parish records.",
+        quote: "When we name our elders aloud, no distance can ever make us strangers."
+      },
+      {
+        decade: "2020s",
+        title: "A Living Digital Archive for the Fifth Generation",
+        location: "Birmingham · Northern Germany · Detroit · Clarendon",
+        summary: "Preserving a century of Robinson–Seaton history so children born in the 2020s know exactly where they stand.",
+        narrative: "Now spanning more than one hundred years, the Robinson–Seaton story stands as a testament to what ordinary families achieve through extraordinary steadfastness. From the hills of Clarendon to the neighborhoods of Birmingham, Northern Germany, and Detroit, the fifth generation inherits not merely a surname, but a blueprint for resilience, hospitality, and joy.",
+        artifactNote: "Living Legacy: This interactive chronicle dedicated to every branch of the tree.",
+        quote: "We are the harvest of prayers spoken a century ago."
+      }
+    ];
+
+    // =========================================================================
+    // 2. DATA: INTERACTIVE FAMILY TREE MEMBERS
+    // =========================================================================
+    const TREE_MEMBERS = {
+      "elders-robinson": {
+        generation: "Generation I · Root Generation",
+        name: "Samuel & Beatrice Robinson",
+        dates: "Early 20th Century · Clarendon, Jamaica",
+        places: "Clarendon Parish, Jamaica",
+        role: "Hillside Cultivators & Parish Elders",
+        bio: "Grounded in the red hills of Clarendon, Samuel and Beatrice Robinson modeled quiet industry, neighborly generosity, and deep reverence for education and faith. Their household established the moral compass passed down to their descendants across the Atlantic.",
+        connections: "Parents & forebears to the Robinson line in Jamaica and Birmingham."
+      },
+      "elders-seaton": {
+        generation: "Generation I · Root Generation",
+        name: "Arthur & Miriam Seaton",
+        dates: "Early 20th Century · St. Catherine & Clarendon, Jamaica",
+        places: "St. Catherine & Clarendon, Jamaica",
+        role: "Artisans, Homemakers & Community Pillars",
+        bio: "Known across their district for craftsmanship, hospitality, and unshakeable poise, Arthur and Miriam Seaton raised children who carried Jamaican dignity into post-war Britain and beyond.",
+        connections: "Parents of Mercybelle 'Jean' Seaton and forebears of the Seaton branch."
+      },
+      "mercybelle": {
+        generation: "Generation II · Matriarchal Cornerstone",
+        name: "Mercybelle “Jean / Nanny” Seaton",
+        dates: "Clarendon, Jamaica → Birmingham, England",
+        places: "Clarendon · Handsworth & Birmingham, UK",
+        role: "Matriarch, NHS Caregiver & Family Anchor",
+        bio: "Affectionately known as Jean to peers and 'Nanny' to younger generations, Mercybelle embodied the Windrush spirit. Crossing from Jamaica to Birmingham, she dedicated decades to caring for patients and family alike. Her kitchen was the undisputed parliament of the family—where advice was candid, tea was strong, and everyone left lighter than they arrived.",
+        connections: "Mother, grandmother, and guiding light to Glen, Bing, Sandy, Katja, Xtina, Natalie, Julia, and the youngest generation."
+      },
+      "glen": {
+        generation: "Generation III · The Builders",
+        name: "Glen Robinson",
+        dates: "Clarendon & Birmingham, UK",
+        places: "Jamaica · West Midlands, England",
+        role: "Craftsman, Historian & Keeper of Stories",
+        bio: "Bridging childhood memories of Jamaica with adult life in Britain, Glen Robinson is celebrated for his sharp recall of family lore, practical skill with his hands, and steady devotion to keeping cousins connected across cities.",
+        connections: "Son of the Windrush generation; uncle and mentor to Natalie, Xtina, and Julia."
+      },
+      "bing": {
+        generation: "Generation III · The Builders",
+        name: "Edward “Bing” Thomas",
+        dates: "Birmingham, United Kingdom",
+        places: "Birmingham, West Midlands",
+        role: "Elder Brother, Mentor & Community Pillar",
+        bio: "A beloved presence throughout Birmingham, Edward 'Bing' Thomas carries the humor, warmth, and loyalty that define the family. Whether offering practical wisdom to younger relatives or celebrating milestones, Bing remains a steady anchor in the Midlands.",
+        connections: "Close family pillar linking the Birmingham household across generations."
+      },
+      "sandy-katja": {
+        generation: "Generation III · The Builders",
+        name: "Fitz-Albert “Sandy” & Katja Seaton",
+        dates: "Birmingham, UK & Northern Germany",
+        places: "United Kingdom · Lower Saxony, Germany",
+        role: "Continental Bridge-Builders",
+        bio: "Fitz-Albert 'Sandy' Seaton carried the family’s Jamaican-British heritage to Northern Germany, where he and Katja Seaton built a vibrant, welcoming home. Together they united Caribbean hospitality, British wit, and German warmth—creating a beloved European gathering point for the entire clan.",
+        connections: "Parents of Christina 'Xtina' and vital link between the UK, German, and US branches."
+      },
+      "xtina": {
+        generation: "Generation IV · Torchbearers",
+        name: "Christina “Xtina”",
+        dates: "Northern Germany & United Kingdom",
+        places: "Northern Germany · Birmingham, UK",
+        role: "Multilingual Bridge & Family Chronicler",
+        bio: "Growing up between Northern Germany and regular family visits to Birmingham, Christina 'Xtina' embodies the cosmopolitan heart of the modern Robinson–Seaton family—fluent in multiple worlds while fiercely proud of Nanny’s Clarendon roots.",
+        connections: "Daughter of Sandy & Katja Seaton; cousin to Natalie and Julia."
+      },
+      "natalie-sean": {
+        generation: "Generation IV · Torchbearers",
+        name: "Natalie Robinson & Sean Cross",
+        dates: "Birmingham, UK → Detroit, Michigan, USA",
+        places: "Birmingham · Detroit, Michigan",
+        role: "North American Pioneers",
+        bio: "Carrying forward the family’s tradition of bold Atlantic crossings, Natalie Robinson and Sean Cross established a vibrant home in Detroit, Michigan. They serve as the North American hub of the family, hosting relatives and passing Robinson–Seaton traditions to the newest generation.",
+        connections: "Transatlantic link connecting Birmingham and Germany to Detroit, Michigan."
+      },
+      "julia": {
+        generation: "Generation IV · Torchbearers",
+        name: "Julia Pennant",
+        dates: "West Midlands, United Kingdom",
+        places: "Birmingham & West Midlands, UK",
+        role: "Educator, Organizer & Kinship Weaver",
+        bio: "Rooted in the West Midlands, Julia Pennant exemplifies the family’s enduring commitment to learning, community uplift, and keeping extended cousins close through every season of life.",
+        connections: "Cousin and generational peer to Natalie, Sean, and Xtina."
+      },
+      "next-gen": {
+        generation: "Generation V · The Horizon",
+        name: "The Fifth-Generation Children",
+        dates: "2010s – 2020s",
+        places: "Birmingham · Northern Germany · Detroit",
+        role: "Heirs to a Century of Grace",
+        bio: "Born across three nations in the twenty-first century, the youngest children of the Robinson–Seaton family carry names, stories, and recipes forged in Clarendon a hundred years ago—ready to write the next century of the journey.",
+        connections: "Grandchildren and great-grandchildren of the Windrush pioneers."
+      }
+    };
+
+    // =========================================================================
+    // 3. DATA: TWELVE VOICES (Oral History Portraits & Archival SVG Plates)
+    // =========================================================================
+    const TWELVE_VOICES = [
+      {
+        id: 1,
+        name: "Samuel & Beatrice Robinson",
+        tag: "jamaica",
+        tagLabel: "Jamaica Roots",
+        era: "1920s – 1940s · Clarendon, Jamaica",
+        quote: "Work the red earth with honesty, keep your word like gold, and never pass a neighbor without a greeting.",
+        story: "In the terraced hills of Clarendon, Samuel and Beatrice built a life measured not by wealth, but by character. Their stone-and-board home echoed with evening hymns and the steady rhythm of tools sharpened for dawn.",
+        plateCaption: "Archival Plate I · Red Hills Homestead, Clarendon Parish",
+        palette: ["#8b3a2b", "#a67c37", "#f5ebe8"]
+      },
+      {
+        id: 2,
+        name: "Arthur & Miriam Seaton",
+        tag: "jamaica",
+        tagLabel: "Jamaica Roots",
+        era: "1920s – 1950s · St. Catherine & Clarendon",
+        quote: "A well-mended seam and a clean threshold tell the world you respect the life God gave you.",
+        story: "Miriam’s sewing machine hummed late into Friday nights preparing crisp Sunday dresses, while Arthur’s carpentry framed doors and benches across the parish. Their discipline and grace traveled across the sea inside their children.",
+        plateCaption: "Archival Plate II · Parish Craft & Sunday Dress, St. Catherine",
+        palette: ["#6b4423", "#a67c37", "#f7f1e3"]
+      },
+      {
+        id: 3,
+        name: "Mercybelle “Jean / Nanny” Seaton",
+        tag: "uk",
+        tagLabel: "Birmingham & UK",
+        era: "1930s – 2010s · Clarendon to Birmingham",
+        quote: "No matter how cold the Midlands wind blew outside, inside my door the kettle was hot and you were somebody.",
+        story: "Arriving in Birmingham during the Windrush era, Mercybelle worked tirelessly in healthcare while raising a family and mentoring newcomers. As 'Nanny', she became the emotional center of gravity for four generations.",
+        plateCaption: "Archival Plate III · Portrait of the Matriarch, Birmingham",
+        palette: ["#8b3a2b", "#4a453e", "#f5ebe8"]
+      },
+      {
+        id: 4,
+        name: "Glen Robinson",
+        tag: "uk",
+        tagLabel: "Birmingham & UK",
+        era: "1950s – Present · Jamaica & Birmingham",
+        quote: "Every family needs someone who remembers the road behind us so the young ones don’t lose their footing.",
+        story: "With deep roots in both Clarendon and Birmingham, Glen Robinson brings stories to life with vivid detail—recalling steamships, early Midland winters, and the quiet triumphs of parents who built everything from scratch.",
+        plateCaption: "Archival Plate IV · Midland Brick & Clarendon Memory",
+        palette: ["#3d4f5f", "#a67c37", "#eef2f5"]
+      },
+      {
+        id: 5,
+        name: "Edward “Bing” Thomas",
+        tag: "uk",
+        tagLabel: "Birmingham & UK",
+        era: "1950s – Present · Birmingham, UK",
+        quote: "Laughter is how we kept our shoulders straight when the week tried to bend us.",
+        story: "Known across Birmingham for his infectious humor, loyalty, and open-hearted counsel, Edward 'Bing' Thomas has spent decades turning family gatherings into celebrations that linger in memory long after the last plate is cleared.",
+        plateCaption: "Archival Plate V · Sunday Gathering in Handsworth",
+        palette: ["#7a3e2e", "#a67c37", "#f5ebe8"]
+      },
+      {
+        id: 6,
+        name: "Fitz-Albert “Sandy” Seaton",
+        tag: "global",
+        tagLabel: "Germany & Detroit",
+        era: "1960s – Present · UK & Northern Germany",
+        quote: "Carry your roots inside your posture, and you can walk peacefully through any country on earth.",
+        story: "From Birmingham to Northern Germany, Fitz-Albert 'Sandy' Seaton carried the family’s Jamaican heritage onto the European continent—building lifelong friendships and proving that kinship thrives across every border.",
+        plateCaption: "Archival Plate VI · Crossing the North Sea, Lower Saxony",
+        palette: ["#2f4858", "#a67c37", "#edf2f4"]
+      },
+      {
+        id: 7,
+        name: "Katja Seaton",
+        tag: "global",
+        tagLabel: "Germany & Detroit",
+        era: "1980s – Present · Northern Germany",
+        quote: "Family is built in the everyday care we show—across languages, coastlines, and generations.",
+        story: "In Northern Germany, Katja Seaton welcomed the Robinson–Seaton story with warmth, curiosity, and devotion—creating a home where German, British, and Jamaican traditions sit side by side in effortless harmony.",
+        plateCaption: "Archival Plate VII · Northern Lights & Open Table",
+        palette: ["#4a6b5d", "#a67c37", "#eef4f1"]
+      },
+      {
+        id: 8,
+        name: "Christina “Xtina”",
+        tag: "global",
+        tagLabel: "Germany & Detroit",
+        era: "1980s – Present · Germany & UK",
+        quote: "Hearing Nanny’s voice taught me that history isn’t distant—it lives right inside the way we love each other.",
+        story: "Shaped by life in Northern Germany and cherished summers in Birmingham, Xtina bridges cultures with natural ease—honoring the elders’ sacrifices while bringing creative energy to the family archive.",
+        plateCaption: "Archival Plate VIII · Two Languages, One Lineage",
+        palette: ["#8b3a2b", "#5c6b73", "#f5ebe8"]
+      },
+      {
+        id: 9,
+        name: "Natalie Robinson",
+        tag: "global",
+        tagLabel: "Germany & Detroit",
+        era: "1980s – Present · Birmingham to Detroit",
+        quote: "When I packed for Detroit, I realized I was carrying the same courage Nanny packed in Jamaica fifty years before.",
+        story: "Transitioning from Birmingham to Detroit, Michigan, Natalie Robinson turned a new American city into a warm extension of the family hearth—keeping Sunday traditions, recipes, and transatlantic calls alive.",
+        plateCaption: "Archival Plate IX · From the Midlands to the Motor City",
+        palette: ["#8b3a2b", "#a67c37", "#f7f1e3"]
+      },
+      {
+        id: 10,
+        name: "Sean Cross",
+        tag: "global",
+        tagLabel: "Germany & Detroit",
+        era: "2000s – Present · Detroit, Michigan",
+        quote: "Joining this family meant stepping into a century-long circle of grace, grit, and genuine welcome.",
+        story: "In Detroit, Sean Cross stands beside Natalie as a dedicated partner and host—embracing the global Robinson–Seaton network and helping anchor the family’s presence in North America.",
+        plateCaption: "Archival Plate X · Detroit Hearth & Transatlantic Kin",
+        palette: ["#3b4252", "#a67c37", "#eceff4"]
+      },
+      {
+        id: 11,
+        name: "Julia Pennant",
+        tag: "uk",
+        tagLabel: "Birmingham & UK",
+        era: "1980s – Present · West Midlands, UK",
+        quote: "Education and service were the twin lamps our elders lit for us; our joy is keeping them burning bright.",
+        story: "Serving her community in the West Midlands, Julia Pennant embodies the Robinson–Seaton dedication to mentorship, thoughtful leadership, and keeping cousins united across every milestone.",
+        plateCaption: "Archival Plate XI · West Midlands Service & Kinship",
+        palette: ["#6d3b47", "#a67c37", "#f6eef0"]
+      },
+      {
+        id: 12,
+        name: "The Fifth Generation",
+        tag: "nextgen",
+        tagLabel: "Next Generation",
+        era: "2010s – 2020s · UK, Germany & USA",
+        quote: "We grow up knowing our story spans islands, oceans, and continents—and every branch belongs to us.",
+        story: "Raised in Birmingham, Northern Germany, and Detroit, the youngest children of the Robinson–Seaton family carry forward a living tapestry of resilience, curiosity, and love into the century ahead.",
+        plateCaption: "Archival Plate XII · Tomorrow’s Horizon",
+        palette: ["#a67c37", "#8b3a2b", "#f7f1e3"]
+      }
+    ];
+
+    // =========================================================================
+    // 4. HELPER: BESPOKE EDITORIAL ARCHIVAL PLATE SVG GENERATOR
+    // =========================================================================
+    function createArchivalPlateSVG(voice, large = false) {
+      const [primary, gold, softBg] = voice.palette;
+      const heightClass = large ? "h-64 sm:h-72" : "h-44";
+      return `
+        <div class="relative w-full ${heightClass} overflow-hidden flex items-center justify-center border-b border-heritage-rule" style="background-color: ${softBg};">
+          <svg viewBox="0 0 400 220" class="w-full h-full object-cover" aria-hidden="true">
+            <!-- Subtle geometric archival framing -->
+            <rect x="14" y="14" width="372" height="192" rx="8" fill="none" stroke="${gold}" stroke-opacity="0.35" stroke-width="1" />
+            <rect x="20" y="20" width="360" height="180" rx="5" fill="none" stroke="${primary}" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="4 4" />
+            
+            <!-- Stylized horizon & compass motif representing continents & sea crossings -->
+            <circle cx="200" cy="105" r="54" fill="none" stroke="${gold}" stroke-opacity="0.35" stroke-width="1.2" />
+            <circle cx="200" cy="105" r="38" fill="${primary}" fill-opacity="0.08" />
+            <path d="M 60 148 Q 130 122, 200 138 T 340 128" fill="none" stroke="${primary}" stroke-opacity="0.35" stroke-width="1.5" />
+            <path d="M 85 162 Q 155 142, 225 154 T 325 146" fill="none" stroke="${gold}" stroke-opacity="0.45" stroke-width="1.2" />
+            
+            <!-- Archival Plate Number -->
+            <text x="200" y="98" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="13" letter-spacing="3" fill="${primary}" opacity="0.85">
+              PLATE ${String(voice.id).padStart(2, '0')}
+            </text>
+            <text x="200" y="118" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9" letter-spacing="2" fill="${primary}" opacity="0.65">
+              ROBINSON–SEATON ARCHIVE
+            </text>
+          </svg>
+          <span class="absolute bottom-2.5 right-3 text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-heritage-surface/90 text-heritage-inkSoft border border-heritage-rule">
+            Inspect Plate ↗
+          </span>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 5. RENDER & INTERACTIVITY LOGIC
+    // =========================================================================
+    document.addEventListener("DOMContentLoaded", () => {
+      // --- Mobile Navigation Toggle ---
+      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      mobileMenuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+      document.querySelectorAll(".mobile-nav-link").forEach(link => {
+        link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+      });
+
+      // --- Render Eleven Decades ---
+      const decadesGrid = document.getElementById("decadesGrid");
+      decadesGrid.innerHTML = DECADES_DATA.map((item, idx) => `
+        <button type="button" data-decade-index="${idx}"
+          class="decade-card group text-left p-6 rounded-2xl bg-heritage-surface border border-heritage-rule hover:border-heritage-accent hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-editorial text-2xl sm:text-3xl font-medium text-heritage-accent group-hover:translate-x-0.5 transition-transform">
+                ${item.decade}
+              </span>
+              <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-heritage-bg text-heritage-muted border border-heritage-rule">
+                Dispatch ${String(idx + 1).padStart(2, '0')}
+              </span>
+            </div>
+            <div class="text-xs font-semibold text-heritage-gold mb-2">
+              ${item.location}
+            </div>
+            <h3 class="font-editorial text-xl font-medium text-heritage-ink mb-2 group-hover:text-heritage-accent transition-colors">
+              ${item.title}
+            </h3>
+            <p class="text-sm text-heritage-inkSoft leading-relaxed">
+              ${item.summary}
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-heritage-rule flex items-center justify-between text-xs font-semibold text-heritage-accent">
+            <span>Read decade dispatch</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </div>
+        </button>
+      `).join("");
+
+      // --- Decade Modal Handling ---
+      const decadeModal = document.getElementById("decadeModal");
+      const decadeModalBody = document.getElementById("decadeModalBody");
+      const closeDecadeModal = document.getElementById("closeDecadeModal");
+
+      function openDecade(index) {
+        const d = DECADES_DATA[index];
+        if (!d) return;
+        decadeModalBody.innerHTML = `
+          <span class="inline-block text-xs font-semibold uppercase tracking-[0.16em] text-heritage-gold mb-1">
+            ${d.location}
+          </span>
+          <h3 id="decadeModalTitle" class="font-editorial text-3xl sm:text-4xl font-medium text-heritage-ink mb-4">
+            ${d.decade} — ${d.title}
+          </h3>
+          <p class="drop-cap text-base sm:text-lg text-heritage-inkSoft leading-relaxed mb-6">
+            ${d.narrative}
+          </p>
+          <blockquote class="p-4 sm:p-5 rounded-xl bg-heritage-accentSoft/60 border-l-4 border-heritage-accent font-editorial italic text-base sm:text-lg text-heritage-ink mb-5">
+            “${d.quote}”
+          </blockquote>
+          <div class="text-xs text-heritage-muted bg-heritage-bg p-3.5 rounded-xl border border-heritage-rule">
+            <strong class="text-heritage-ink">Archival Note:</strong> ${d.artifactNote}
+          </div>
+        `;
+        decadeModal.classList.remove("hidden");
+        decadeModal.classList.add("flex");
+      }
+
+      decadesGrid.addEventListener("click", (e) => {
+        const card = e.target.closest(".decade-card");
+        if (card) {
+          openDecade(Number(card.dataset.decadeIndex));
+        }
+      });
+
+      closeDecadeModal.addEventListener("click", () => {
+        decadeModal.classList.add("hidden");
+        decadeModal.classList.remove("flex");
+      });
+
+      decadeModal.addEventListener("click", (e) => {
+        if (e.target === decadeModal) {
+          decadeModal.classList.add("hidden");
+          decadeModal.classList.remove("flex");
+        }
+      });
+
+      // --- Interactive Family Tree ---
+      const treeDetailPanel = document.getElementById("treeDetailPanel");
+      const treeNodes = document.querySelectorAll(".tree-node");
+
+      function renderTreeMember(key) {
+        const m = TREE_MEMBERS[key];
+        if (!m) return;
+
+        treeNodes.forEach(btn => {
+          if (btn.dataset.member === key) {
+            btn.classList.add("tree-node-active");
+          } else {
+            btn.classList.remove("tree-node-active");
+          }
+        });
+
+        treeDetailPanel.innerHTML = `
+          <span class="inline-block text-[11px] font-bold uppercase tracking-[0.16em] text-heritage-accent mb-2">
+            ${m.generation}
+          </span>
+          <h3 class="font-editorial text-2xl sm:text-3xl font-medium text-heritage-ink leading-tight">
+            ${m.name}
+          </h3>
+          <p class="text-xs font-semibold text-heritage-gold mt-1.5 mb-5">
+            ${m.places} · ${m.role}
+          </p>
+          <div class="h-[1px] bg-heritage-rule mb-5"></div>
+          <p class="text-sm sm:text-base text-heritage-inkSoft leading-relaxed mb-6">
+            ${m.bio}
+          </p>
+          <div class="p-4 rounded-xl bg-heritage-bg border border-heritage-rule">
+            <span class="block text-[11px] font-bold uppercase tracking-wider text-heritage-muted mb-1">
+              Kinship Ties
+            </span>
+            <p class="text-xs sm:text-sm text-heritage-ink">
+              ${m.connections}
+            </p>
+          </div>
+        `;
+      }
+
+      // Initialize with Matriarch Mercybelle 'Jean / Nanny' Seaton
+      renderTreeMember("mercybelle");
+
+      treeNodes.forEach(node => {
+        node.addEventListener("click", () => {
+          renderTreeMember(node.dataset.member);
+        });
+      });
+
+      // --- Render Twelve Voices & Filtering ---
+      const voicesGrid = document.getElementById("voicesGrid");
+      const filterBtns = document.querySelectorAll(".voice-filter-btn");
+
+      function renderVoices(filter = "all") {
+        const filtered = filter === "all"
+          ? TWELVE_VOICES
+          : TWELVE_VOICES.filter(v => v.tag === filter);
+
+        voicesGrid.innerHTML = filtered.map(v => `
+          <article class="rounded-2xl bg-heritage-bg border border-heritage-rule overflow-hidden flex flex-col justify-between hover:border-heritage-accent/70 transition-all shadow-xs">
+            <div>
+              <button type="button" data-voice-id="${v.id}" class="voice-plate-trigger block w-full text-left focus:outline-none">
+                ${createArchivalPlateSVG(v, false)}
+              </button>
+              <div class="p-6">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-[11px] font-semibold uppercase tracking-wider text-heritage-accent">
+                    ${v.tagLabel}
+                  </span>
+                  <span class="text-[11px] text-heritage-muted">
+                    Voice ${String(v.id).padStart(2, '0')} / 12
+                  </span>
+                </div>
+                <h3 class="font-editorial text-xl sm:text-2xl font-medium text-heritage-ink">
+                  ${v.name}
+                </h3>
+                <p class="text-xs text-heritage-gold font-medium mt-0.5 mb-3">
+                  ${v.era}
+                </p>
+                <p class="text-sm text-heritage-inkSoft leading-relaxed">
+                  ${v.story}
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <blockquote class="pt-4 border-t border-heritage-rule font-editorial italic text-sm text-heritage-ink">
+                “${v.quote}”
+              </blockquote>
+            </div>
+          </article>
+        `).join("");
+      }
+
+      renderVoices("all");
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach(b => {
+            b.classList.remove("bg-heritage-accent", "text-white");
+            b.classList.add("bg-heritage-bg", "text-heritage-inkSoft", "border", "border-heritage-rule");
+          });
+          btn.classList.add("bg-heritage-accent", "text-white");
+          btn.classList.remove("bg-heritage-bg", "text-heritage-inkSoft", "border", "border-heritage-rule");
+          renderVoices(btn.dataset.filter);
+        });
+      });
+
+      // --- Lightbox Modal for Archival Plates ---
+      const lightboxModal = document.getElementById("lightboxModal");
+      const lightboxBody = document.getElementById("lightboxBody");
+      const closeLightbox = document.getElementById("closeLightbox");
+
+      function openLightbox(voiceId) {
+        const v = TWELVE_VOICES.find(item => item.id === voiceId);
+        if (!v) return;
+        lightboxBody.innerHTML = `
+          ${createArchivalPlateSVG(v, true)}
+          <div class="p-6 sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-semibold uppercase tracking-[0.15em] text-heritage-accent">
+                ${v.plateCaption}
+              </span>
+              <span class="text-xs text-heritage-muted">${v.era}</span>
+            </div>
+            <h3 id="lightboxTitle" class="font-editorial text-2xl sm:text-3xl font-medium text-heritage-ink mb-4">
+              ${v.name}
+            </h3>
+            <p class="text-base text-heritage-inkSoft leading-relaxed mb-5">
+              ${v.story}
+            </p>
+            <blockquote class="p-4 rounded-xl bg-heritage-accentSoft/60 border-l-4 border-heritage-accent font-editorial italic text-base text-heritage-ink">
+              “${v.quote}”
+            </blockquote>
+          </div>
+        `;
+        lightboxModal.classList.remove("hidden");
+        lightboxModal.classList.add("flex");
+      }
+
+      voicesGrid.addEventListener("click", (e) => {
+        const trigger = e.target.closest(".voice-plate-trigger");
+        if (trigger) {
+          openLightbox(Number(trigger.dataset.voiceId));
+        }
+      });
+
+      closeLightbox.addEventListener("click", () => {
+        lightboxModal.classList.add("hidden");
+        lightboxModal.classList.remove("flex");
+      });
+
+      lightboxModal.addEventListener("click", (e) => {
+        if (e.target === lightboxModal) {
+          lightboxModal.classList.add("hidden");
+          lightboxModal.classList.remove("flex");
+        }
+      });
+
+      // --- Close Modals with Escape Key ---
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          decadeModal.classList.add("hidden");
+          decadeModal.classList.remove("flex");
+          lightboxModal.classList.add("hidden");
+          lightboxModal.classList.remove("flex");
+        }
+      });
+    });
+  </script>
+</body>
+</html>
